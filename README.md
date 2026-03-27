@@ -1,6 +1,13 @@
-# Project Title
+# Economic Analysis of the Texas-Licensed Pharmacist Workforce
 
 Welcome to our Science Project Repository!
+
+This project conducts an economic analysis of the Texas-licensed pharmacist workforce through the lens of workforce statistics. The analysis focuses on four key dimensions of pharmacist supply and attrition in Texas:
+
+1. **Rate of incoming pharmacists** — graduates entering the workforce from Texas Colleges and Schools of Pharmacy
+2. **Licensure by reciprocity** — pharmacists licensed in Texas after initial licensure in other states
+3. **Rate of burnout** — workforce attrition attributable to occupational burnout
+4. **Rate of retirement** — workforce attrition attributable to retirement
 
 This project uses [CRediT (Contributor Roles Taxonomy)](https://credit.niso.org/) to clearly specify the roles and contributions of each individual participant from the outset. CRediT enables transparency and recognition for the diverse contributions to scholarly work.
 
@@ -55,6 +62,17 @@ Role assignments are established **at project start** but can be amended as need
 
 Please respect citation and licensing requirements as described in the [LICENSE](LICENSE) file.
 
+## Data Sources
+
+Key data sources for this analysis include:
+
+- **Texas State Board of Pharmacy (TSBP)** — licensure statistics, reciprocity records, and active pharmacist counts
+- **Texas Colleges and Schools of Pharmacy** — annual graduate enrollment and degree conferral data
+- **Accreditation Council for Pharmacy Education (ACPE)** — accredited program outcomes
+- **Bureau of Labor Statistics (BLS)** — occupational employment and wage statistics for pharmacists
+- **American Pharmacists Association (APhA)** — burnout and job satisfaction survey data
+- **National Association of Boards of Pharmacy (NABP)** — licensure transfer and NAPLEX pass rate data
+
 ## Questions
 
 For clarifications on CRediT roles or project process, open an issue or contact the lead.
@@ -63,3 +81,5 @@ For clarifications on CRediT roles or project process, open an issue or contact 
 
 **References:**
 - [CRediT Taxonomy](https://credit.niso.org/)
+- [Texas State Board of Pharmacy](https://www.pharmacy.texas.gov/)
+- [Accreditation Council for Pharmacy Education](https://www.acpe-accredit.org/)

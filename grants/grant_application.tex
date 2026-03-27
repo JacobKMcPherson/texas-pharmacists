@@ -24,10 +24,10 @@
 
 \begin{lyxlist}{00.00.0000.000.000.000}
 
-    \item [{\textbf{Project Title}}] \textbf{A Most Beautiful Title}
+    \item [{\textbf{Project Title}}] \textbf{Economic Analysis of the Texas-Licensed Pharmacist Workforce: Modeling Supply, Attrition, and Sustainability}
     \item [{\textbf{PD/PI}}] FirstName LastName
-    \item [{\textbf{Affiliation}}] ABC University, Department of Stuff    
-    \item [{\textbf{Sponsor}}] NIH -- Institute Name
+    \item [{\textbf{Affiliation}}] ABC University, Department of Pharmaceutical Health Outcomes and Policy    
+    \item [{\textbf{Sponsor}}] NIH -- National Institute on Minority Health and Health Disparities (NIMHD)
     \item [{\textbf{Type}}] R01 / R21 / R03 / Other 
     \item [{\textbf{FOA}}] PA-XX-XXX
     \item [{\textbf{Deadline}}] Month Day, Year 
@@ -56,11 +56,21 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Specific Aims}
 
-\lipsum[1]
+The Texas pharmacist workforce is under growing pressure from population expansion, changing pharmacy practice models, and significant attrition due to burnout and retirement.
+Understanding the economic dynamics of pharmacist workforce supply and attrition is essential for sustainable healthcare delivery planning in Texas.
+This project will develop a comprehensive economic model of the Texas-licensed pharmacist workforce, quantifying inflow rates from in-state pharmacy schools and reciprocity licensure, and outflow rates from burnout and retirement.
 
-~
+\textbf{Aim 1: Quantify the rate of new pharmacists entering the Texas workforce from accredited Texas Colleges and Schools of Pharmacy.}
+We will compile annual data on Pharm.D.\ graduates and initial NAPLEX pass rates for all ACPE-accredited Texas programs, and model year-over-year trends in school-based workforce inflow.
 
-Example of citations \cite{einstein1935can, dirac1974principles, feynman1948space}.
+\textbf{Aim 2: Characterize the volume and geographic origins of pharmacists entering Texas via licensure reciprocity.}
+We will analyze TSBP score-transfer records to identify temporal trends, top origin states, and net reciprocity contribution to total Texas pharmacist supply.
+
+\textbf{Aim 3: Estimate the economic burden of pharmacist burnout-driven attrition in Texas.}
+Drawing on published burnout prevalence data and replacement cost models, we will estimate the annual number of pharmacist full-time equivalents (FTEs) lost to burnout and the associated economic costs, including recruitment, training, and productivity loss.
+
+\textbf{Aim 4: Project pharmacist retirement rates and their impact on net workforce supply over the next 20 years.}
+Using the age distribution of currently licensed Texas pharmacists and actuarial retirement probability data, we will forecast retirement-driven attrition and assess whether projected inflows are sufficient to sustain workforce supply.
 
 \newpage
 
@@ -74,48 +84,30 @@ Example of citations \cite{einstein1935can, dirac1974principles, feynman1948spac
 % ====================================================================
 \subsection{Significance}
 
-\subsubsection{\blah} 
+\subsubsection{The Texas pharmacist workforce faces a dual challenge of insufficient inflow and accelerating attrition} 
 
-\paragraph*{Paragraph.} 
-
-\lipsum[2]
+\paragraph*{Background.} 
+Texas is the second most populous state in the United States and has one of the fastest-growing healthcare workforces in the country.
+Pharmacists serve critical functions across community, hospital, and specialty pharmacy settings.
+However, the state's pharmacist workforce is under strain: new-graduate pipelines may be insufficient relative to population demand, burnout-driven attrition is poorly quantified at the state level, and demographic aging suggests an impending wave of retirements.
+An economic analysis that synthesizes all four major workforce dynamics---school-based inflow, reciprocity inflow, burnout attrition, and retirement attrition---has not previously been conducted for Texas.
 
 % ====================================================================
 %       INNOVATION
 % ====================================================================
 \subsection{Innovation}
 
-\subsubsection{\blah}
+\subsubsection{This project introduces the first state-level economic model of pharmacist workforce dynamics in Texas}
 
-Here is an example of an itemized list:
+This project is innovative in the following respects:
 
 \begin{itemize}
 
-    \item \textbf{Item:} \lipsum[10][1-2] 
+    \item \textbf{State-level focus:} Prior workforce analyses have primarily used national-level data. This project aggregates TSBP, ACPE, and NABP data to produce Texas-specific estimates with regional granularity.
     
-    \item \textbf{Item:} \lipsum[10][3] 
+    \item \textbf{Integrated inflow-attrition model:} By simultaneously modeling both supply-side (graduates, reciprocity) and demand-side (burnout, retirement) dynamics, this project provides a net workforce balance sheet that has not previously been available to Texas policymakers.
     
 \end{itemize}
-
-Here is an example of a 2-part numbered list:
-
-\begin{enumerate}
-
-    \item \textbf{Item:} \lipsum[5][1-2]
-
-    \item \textbf{Item:} \lipsum[5][1-2]
-
-\end{enumerate}
-
-\lipsum[3][1-5]
-
-\begin{enumerate}[resume]
-
-    \item \textbf{Item:} \lipsum[5][1-2]
-
-    \item \textbf{Item:} \lipsum[5][1-2]
-
-\end{enumerate}
 
 % ====================================================================
 %       PROGRESS REPORT (for renewals only)
@@ -131,24 +123,24 @@ Here is an example of a 2-part numbered list:
 % ====================================================================
 \subsection{Approach}
 
-\subsubsection{\blah}
+\subsubsection{Data sources and study design}
 
-\lipsum[5]
+This study uses a cross-sectional time-series design, analyzing publicly available workforce data over a 10-year period.
+Primary data sources include TSBP annual licensure reports, ACPE program outcome reports, NABP NAPLEX pass-rate data, BLS Occupational Employment and Wage Statistics, and published pharmacist workforce surveys.
 
 ~
 
-Inline equations are written as $\rho = \sum_{l,m}c_{lm}T_{lm}$, and main equations are written as:
+Workforce net balance is defined as:
 
 % ----- INSERT EQUATION ----------------------------------------------
 \begin{equation}
-    \frac{\partial\rho\left(t\right)}{\partial t}=-i\left[H,\rho\left(t\right)\right]-\Gamma\left(\rho\left(t\right)-\rho_{0}\right)
-    \label{eq:equation_1}
+    W_{\text{net}} = \left(G_{\text{TX}} + R_{\text{recip}}\right) - \left(A_{\text{burnout}} + A_{\text{retire}}\right)
+    \label{eq:workforce_balance}
 \end{equation}
 % ----- END EQUATION -------------------------------------------------
 
-See Equation \ref{eq:equation_1}. 
-
-Here are some Greek letters: \textalpha, \textlambda, \textbeta, \textgamma, \textDelta, \textomega, \textOmega, etc. 
+where $G_{\text{TX}}$ is annual in-state graduate inflow, $R_{\text{recip}}$ is reciprocity inflow, $A_{\text{burnout}}$ is burnout-driven attrition, and $A_{\text{retire}}$ is retirement-driven attrition.
+See Equation \ref{eq:workforce_balance}.
 
 \clearpage
 

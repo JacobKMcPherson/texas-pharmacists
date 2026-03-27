@@ -3,5 +3,8 @@
 .RData
 .Ruserdata
 
-manuscript/data/raw/Clostridioides difficile pathogen database (2025-10-28).csv
-manuscript/data/raw/Clostridioides difficile pathogen database (2025-10-28).csv.gz
+# Raw data files (large; tracked locally but not committed)
+manuscript/data/raw/*.csv
+manuscript/data/raw/*.csv.gz
+manuscript/data/raw/*.xlsx
+manuscript/data/raw/*.xls
